@@ -2,8 +2,8 @@
 **Developer | Student**
 
 ## 😁 About Me
-### I am Adrienne Pagaran from NU-Laguna taking BS Computer Science (4th Year). 
-Coding wasn't my first choice in the first place when i got to code things or techy stuffs but as soon as i landed the course and currently being a 3rd year student now, 
+### I am Adrienne Pagaran from NU-Laguna taking BS Computer Science (4th Year).
+Coding wasn't my first choice in the first place when i got to code things or techy stuffs but as soon as i landed the course and currently being a 4th year student now, 
 i aim to discover more about this field and learn things that on what can technology do. I have a deep passion for playing Games such as Valorant and AAA Games.
 Im Currently trying to upskill my coding capabilities as well as some logics here in my profile.
 
@@ -38,6 +38,6 @@ Im Currently trying to upskill my coding capabilities as well as some logics her
 
 <div align="center">
   <a href="https://github.com/pagaranAG">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pagaranAG&layout=compact&langs_count=7&bg_color=1F1D36&title_color=E94560&text_color=FFE3E3&border_color=E94560"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krisnarane&layout=compact&langs_count=7&bg_color=1F1D36&title_color=E94560&text_color=FFE3E3&border_color=E94560"/>
   </a>
 </div>
