@@ -41,6 +41,6 @@ Im Currently trying to upskill my coding capabilities as well as some logics her
 
 <div align="center">
   <a href="https://github.com/pagaranAG">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pagaranAG&layout=compact&langs_count=7&bg_color=1F1D36&title_color=E94560&text_color=FFE3E3&border_color=E94560" />
+    https://github-readme-stats.vercel.app/api?username=pagaranAG&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage
   </a>
 </div>
