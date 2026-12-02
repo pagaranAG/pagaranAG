@@ -41,6 +41,6 @@ Im Currently trying to upskill my coding capabilities as well as some logics her
 
 <div align="center">
   <a href="https://github.com/pagaranAG">
-    ![pagaranAG GitHub stats](https://github-readme-stats.vercel.app/api?username=pagaranAG&show_icons=true)
+    ![pagaranAG GitHub stats](https://github-readme-stats.vercel.app/api?username=pagaranAG&show_icons=true&theme=radical)
   </a>
 </div>
