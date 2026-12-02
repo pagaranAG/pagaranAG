@@ -1,7 +1,6 @@
 
 # 👋 Hi, I'm Gab!
-</p>
-  
+
 **Developer | Student**
 
 
