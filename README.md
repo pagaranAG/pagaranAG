@@ -41,4 +41,3 @@ Im Currently trying to upskill my coding capabilities as well as some logics her
 
 
  
-<img src="https://ghstats.dev/api/card?username=pagaranAG&border_radius=4" alt="GitHub Stats Card" />
