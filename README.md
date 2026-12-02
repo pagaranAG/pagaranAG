@@ -1,5 +1,7 @@
+<p align="center">
 # 👋 Hi, I'm Gab!
 **Developer | Student**
+</p>
 
 ## 😁 About Me
 ### I am Adrienne Pagaran from NU-Laguna taking BS Computer Science (4th Year).
