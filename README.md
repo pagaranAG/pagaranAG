@@ -41,6 +41,5 @@ Im Currently trying to upskill my coding capabilities as well as some logics her
 
 
  
-    ![pagaranAG GitHub stats](https://github-readme-stats.vercel.app/api?username=pagaranAG&show_icons=true&theme=radical)
- 
+<img height="180em" src="https://github-readme-stats.vercel.app/api?/top-langs/?username=krisnarane&layout=compact&langs_count=7&bg_color=1F1D36&title_color=E94560&text_color=FFE3E3&border_color=E94560"/> 
 
