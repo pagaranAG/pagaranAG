@@ -39,8 +39,8 @@ Im Currently trying to upskill my coding capabilities as well as some logics her
   <img src="https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white" />
 </p>
 
-<div align="center">
-  <a href="https://github.com/pagaranAG">
+
+ 
     ![pagaranAG GitHub stats](https://github-readme-stats.vercel.app/api?username=pagaranAG&show_icons=true&theme=radical)
-  </a>
-</div>
+ 
+
